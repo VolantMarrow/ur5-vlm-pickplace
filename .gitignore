@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+*.db
+*.db-shm
+*.db-wal
+*.code-workspace
+.env
+build/
+install/
+log/
+.DS_Store

@@ -1,0 +1,9 @@
+# Request
+string object_name     # "red" or "green"
+---
+# Response
+float64 x
+float64 y
+float64 z
+float64 width
+bool success
